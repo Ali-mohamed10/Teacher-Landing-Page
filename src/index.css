@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-cairo: "Cairo", sans-serif;
+}
+
+:root {
+  font-family: "Cairo", sans-serif;
+  direction: rtl;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900;
+}
+input {
+  font-size: 13px;
+}

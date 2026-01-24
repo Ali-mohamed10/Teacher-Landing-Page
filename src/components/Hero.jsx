@@ -13,14 +13,35 @@ const Hero = () => {
   return (
     <section
       id="hero"
-      className="relative w-full min-h-[90vh] bg-linear-to-br from-indigo-50 via-white to-blue-50 overflow-hidden flex items-center pt-15"
+      className="relative w-full min-h-[90vh] bg-linear-to-br from-indigo-50 via-white to-blue-50 overflow-hidden flex items-center py-15"
     >
       {/* Background Decorative Blobs */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-blue-200/30 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-indigo-200/30 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
 
-      <div className="container mx-auto px-4 md:px-8 py-12 md:py-20 relative z-10">
+      <div className="container mx-auto px-4 md:px-8 relative z-10">
+        <div className="flex items-center gap-6 pb-14 text-gray-500 text-sm font-semibold">
+          <div className="flex items-center gap-2">
+            <FaUniversity className="text-blue-500 text-lg" />
+            <span>جامعات سعودية وعالمية</span>
+          </div>
+          <div className="flex items-center gap-2">
+            <FaChalkboardTeacher className="text-indigo-500 text-lg" />
+            <span>تدريس حضوري وعن بعد</span>
+          </div>
+        </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+          {/* Image Content (Left Side in RTL) */}
+          <div className="relative">
+            {/* Abstract Shapes behind image */}
+            <div className="absolute h-auto inset-0 bg-linear-to-tr from-blue-600 to-indigo-600 rounded-[3rem] rotate-3 opacity-10 scale-105"></div>
+            <img
+              src={teacherImg}
+              alt="مدرس خصوصي"
+              loading="lazy"
+              className="relative w-full max-w-lg mx-auto rounded-[2.5rem] shadow-2xl object-cover border-4 border-white z-10 transform hover:scale-[1.02] transition-transform duration-500"
+            />
+          </div>
           {/* Text Content (Right Side in RTL) */}
           <div className="text-right space-y-8 animate-fade-in-up">
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-bold shadow-sm mb-4 border border-blue-200">
@@ -29,9 +50,9 @@ const Hero = () => {
             </div>
 
             <h1 className="text-2xl font-black text-gray-900 leading-tight">
-              مدرس خصوصي <br />
+              مدرس خصوصي{" "}
               <span className="text-transparent bg-clip-text bg-linear-to-l from-blue-600 to-indigo-600">
-                موثوق ومعتمد
+                موثوق
               </span>
             </h1>
 
@@ -56,29 +77,6 @@ const Hero = () => {
                 تصفح المواد
               </a>
             </div>
-
-            <div className="flex items-center gap-6 pt-8 text-gray-500 text-sm font-semibold">
-              <div className="flex items-center gap-2">
-                <FaUniversity className="text-blue-500 text-lg" />
-                <span>جامعات سعودية وعالمية</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <FaChalkboardTeacher className="text-indigo-500 text-lg" />
-                <span>تدريس حضوري وعن بعد</span>
-              </div>
-            </div>
-          </div>
-
-          {/* Image Content (Left Side in RTL) */}
-          <div className="relative">
-            {/* Abstract Shapes behind image */}
-            <div className="absolute h-[400px] inset-0 bg-linear-to-tr from-blue-600 to-indigo-600 rounded-[3rem] rotate-3 opacity-10 scale-105"></div>
-            <img
-              src={teacherImg}
-              alt="مدرس خصوصي"
-              loading="lazy"
-              className="relative w-full max-w-lg mx-auto rounded-[2.5rem] shadow-2xl object-cover border-4 border-white z-10 transform hover:scale-[1.02] transition-transform duration-500"
-            />
           </div>
         </div>
       </div>

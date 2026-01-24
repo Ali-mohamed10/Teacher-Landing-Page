@@ -1,11 +1,11 @@
-import { FaChevronLeft, FaMapMarkerAlt, FaEdit } from "react-icons/fa";
+import { FaChevronLeft, FaEdit } from "react-icons/fa";
 import { useAuth } from "../context/AuthContext";
 
 const TeacherCard = ({
   name = " ابو مالك المصري",
   roleType = ["تدريس عن بعد", "تدريس حضوري"],
   subjects = ["كهربا", "اتصالات", "برمجة"],
-  location = "المملكة العربية السعودية / الرياض",
+  // location = "المملكة العربية السعودية / الرياض",
   image = "https://img.freepik.com/free-vector/businessman-character-avatar-isolated_24877-60111.jpg?t=st=1717531234~exp=1717534834~hmac=...",
   whatsappNumber = "966502708817",
   onEdit,
@@ -40,7 +40,7 @@ const TeacherCard = ({
       </div>
 
       {/* Name */}
-      <h3 className="text-3xl font-bold text-gray-800 mb-6 flex items-center gap-2">
+      <h3 className="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-2">
         {name}
         {currentUser && (
           <button
@@ -96,7 +96,7 @@ const TeacherCard = ({
       <div className="w-full h-px bg-gray-100 mb-4"></div>
 
       {/* Location */}
-      <div className="flex items-center justify-center gap-3 text-gray-700 mb-6 w-full relative">
+      {/* <div className="flex items-center justify-center gap-3 text-gray-700 mb-6 w-full relative">
         {currentUser && (
           <button
             onClick={onEdit}
@@ -107,7 +107,7 @@ const TeacherCard = ({
         )}
         <FaMapMarkerAlt className="text-gray-900 text-lg" />
         <span className="text-sm font-bold text-gray-600">{location}</span>
-      </div>
+      </div> */}
 
       {/* Contact Button */}
       <div className="w-full flex justify-end">

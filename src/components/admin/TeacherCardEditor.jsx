@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { db } from "../../Firebase/firebase.config";
 import { doc, getDoc, setDoc } from "firebase/firestore";
 import { FaSave, FaSpinner } from "react-icons/fa";
@@ -9,7 +9,7 @@ const TeacherCardEditor = ({ onClose }) => {
     name: " ابو مالك المصري",
     roleType: "تدريس عن بعد\nتدريس حضوري",
     subjects: "كهربا\nاتصالات\nبرمجة",
-    location: "المملكة العربية السعودية / الرياض",
+    // location: "المملكة العربية السعودية / الرياض",
     whatsappNumber: "966502708817",
   });
   const [loading, setLoading] = useState(true);
@@ -98,7 +98,7 @@ const TeacherCardEditor = ({ onClose }) => {
             />
           </div>
 
-          <div className="md:col-span-2">
+          {/* <div className="md:col-span-2">
             <label className="block text-sm font-medium text-gray-700 mb-1">
               الموقع
             </label>
@@ -110,7 +110,7 @@ const TeacherCardEditor = ({ onClose }) => {
               className="w-full p-2 border border-gray-300 rounded focus:ring-blue-500 focus:border-blue-500"
               placeholder="المملكة العربية السعودية / الرياض"
             />
-          </div>
+          </div> */}
 
           <div className="md:col-span-2">
             <PointsListEditor

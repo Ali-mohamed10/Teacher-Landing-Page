@@ -19,11 +19,11 @@ function Home() {
     <div className="min-h-screen font-cairo bg-gray-50 text-gray-900 overflow-x-hidden">
       <Navbar />
       <main>
+        <Teachers />
         <Hero />
         <TrustFeatures />
         <Services />
         <Universities />
-        <Teachers />
         <Contact />
       </main>
       <Footer />

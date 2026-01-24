@@ -39,14 +39,14 @@ const Teachers = () => {
   };
 
   return (
-    <section className="py-20 bg-gray-50 relative">
+    <section className="pt-30 pb-7 bg-gray-50 relative">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
           <h2 className="text-4xl font-bold text-gray-900 mb-4 inline-flex items-center gap-3">
             نخبة من المعلمين
           </h2>
           <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-            أفضل المعلمين الموثوقين لتقديم دروس خصوصية بجودة عالية
+            اكثر من 500 طالب على مدار 7 سنوات
           </p>
         </div>
 
